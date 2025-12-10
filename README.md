@@ -47,12 +47,3 @@ src/
   └── index.css        # Global styles với Tailwind
 ```
 
-## Tính năng
-
-- ✅ Layout với Sidebar có thể thu gọn
-- ✅ Responsive design
-- ✅ Sử dụng Ant Design components
-- ✅ Tích hợp Tailwind CSS
-- ✅ TypeScript support
-- ✅ Hot Module Replacement (HMR)
-
